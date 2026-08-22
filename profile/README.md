@@ -1,47 +1,39 @@
 # THE SHIT
 
-**Developer tools that don't suck.**
+**Scaling Humans Into Tomorrow.**
 
-We build autonomous agent infrastructure that ships production code. No hand-holding, no babysitting, no bullshit.
+If shit ain’t tight, shit ain’t right.
 
-## What We Build
+We build tools that take the code seriously and themselves not too seriously. PHP packages with tests. A Spotify CLI that will not merge without a song. A zombie ebike game set on a real Mesa street. Agents may type. Humans merge.
 
-**[Conduit](https://github.com/conduit-ui)** - GitHub automation suite for AI agents
-Composable PHP packages that give agents GitHub superpowers. Create issues, manage PRs, trigger workflows, review code.
+## Soul
 
-**[Agents](https://github.com/the-shit/agents)** - Laravel Zero CLI for autonomous development
-Ship-agents GitHub App interface. Point it at a repo, watch it work.
+**[music](https://github.com/the-shit/music)** — Spotify CLI that rips. 30+ commands, MCP, a php-tui player, mood autopilot. Every commit carries the track that was playing. CI enforces it. No music, no merge.
 
-**[Chat](https://github.com/the-shit/chat)** - Multi-model orchestration layer
-Human-in-the-loop command center. Laravel 12 + Inertia + Vue 3.
+The [vibes page](https://the-shit.github.io/music/vibes.html) is the soundtrack of the codebase.
 
-## Philosophy
+## Floor
 
-**Swarm methodology** - Parallel agents attack problems from multiple angles
-**Mob programming for AI** - Architect, implement, test, review in parallel
-**Humans orchestrate** - Strategic guidance, not line-by-line coding
-**Bad PR > No PR** - Ship fast, iterate faster
+Packages other apps actually require.
 
-We follow Musk's Algorithm:
-1. Question the requirement
-2. Delete unnecessary complexity
-3. Simplify
-4. Accelerate
-5. Automate
+| | |
+|---|---|
+| **[vector](https://github.com/the-shit/vector)** | Thin Saloon connector for Qdrant |
+| **[observability](https://github.com/the-shit/observability)** | One OTLP/SigNoz wiring. Telemetry failure never throws |
+| **[prep-packet](https://github.com/the-shit/prep-packet)** | Immutable packet between intake and output. Never the raw body |
+| **[finance](https://github.com/the-shit/finance)** | Privacy-first Plaid tooling for Laravel |
 
-## The Vision
+## Joke that ships
 
-Issues are suggestions. Commits are attempts. PRs are proposals.
-**Humans curate. Agents execute.**
+**[bikes-v2](https://github.com/the-shit/bikes-v2)** — Zombie-apocalypse ebike survival, Mesa AZ. [Play it](https://bikes-v2.jordanpartridge.us).
 
-## Join the Swarm
+**[kit](https://github.com/the-shit/kit)** — Asset factory for that game. Assign work, don’t ask a chatbot to vibe a mesh.
 
-- Open issues on any repo
-- Ship PRs (yes, even bad ones)
-- Build packages for the Conduit ecosystem
-- Run autonomous agents in production
+## How work enters
 
-Enterprise support: jordan@partridge.rocks
+Issues are suggestions. SPECs are the gate. PRs are proposals. **Humans curate. Agents execute inside the spec.**
+
+The [vision](https://github.com/the-shit/.github/blob/master/VISION.md) is the longer version. Quiet repos stay quiet; they are not deleted.
 
 ---
 

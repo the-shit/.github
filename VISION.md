@@ -1,147 +1,64 @@
-# The Vision
+# Vision
 
-## Ecosystem Architecture
+**THE SHIT** — Scaling Humans Into Tomorrow.
+
+If shit ain’t tight, shit ain’t right.
+
+This org is not an agent company. It is a connection company that happens to let agents type. The products are CLIs and packages you can install, a game you can ride, and a soundtrack CI will not let you skip.
+
+## Catalog
+
+Living, public, in this order:
+
+1. **Soul** — [`music`](https://github.com/the-shit/music). Teen angst with Pest. The commit has a track URL or the build is red.
+2. **Floor** — [`vector`](https://github.com/the-shit/vector), [`observability`](https://github.com/the-shit/observability), [`prep-packet`](https://github.com/the-shit/prep-packet), [`finance`](https://github.com/the-shit/finance). Other house apps depend on these. They are allowed to be boring.
+3. **Joke that ships** — [`kit`](https://github.com/the-shit/kit) + [`bikes-v2`](https://github.com/the-shit/bikes-v2). Zombie ebikes on Jan Ave. Player feedback is the inbox.
+
+Public method, not the hero: [`review`](https://github.com/the-shit/review), [`agent-skeleton`](https://github.com/the-shit/agent-skeleton).
+
+Quiet is not deleted. It is not advertised. `core` is archived.
 
 ```mermaid
-flowchart TB
-    subgraph IDENTITY["JORDAN PARTRIDGE"]
-        direction TB
-        philosophy["Bad PR > No PR / Ship constantly"]
-        role["Human Reviews, Agents Produce"]
-        devstyle["Laravel devotee / Taylor disciple"]
-    end
-
-    subgraph VISION["THE VISION"]
-        direction TB
-        liberation["Liberation from corporate tools"]
-        autonomy["Developer autonomy + AI leverage"]
-        connection["Connection company not AI company"]
-    end
-
-    subgraph ECOSYSTEM["THE ECOSYSTEM"]
-        direction LR
-
-        subgraph CONDUIT["conduit-ui"]
-            connector["Connector"]
-            prs["PRS"]
-            issues["Issues"]
-            repos["Repos"]
-            commits["Commits"]
-            actions["Actions"]
-        end
-
-        subgraph SHIT["the-shit"]
-            chat["Chat App"]
-            agents["Agents"]
-            brain["Brain"]
-        end
-
-        subgraph TOOLKIT["Agentic Toolkit"]
-            binary["Laravel Zero CLI"]
-            knowledge["Knowledge Repo"]
-            claudemem["claude-mem"]
-            skill["Claude Skill"]
-        end
-    end
-
-    subgraph PRINCIPLES["OPERATING PRINCIPLES"]
-        p1["Context is finite"]
-        p2["Agents never block"]
-        p3["The spec IS the program"]
-        p4["Autonomy with guardrails"]
-        p5["CLI over MCP overhead"]
-    end
-
-    subgraph INFLUENCES["INFLUENCES"]
-        taylor["Taylor Otwell"]
-        joe["Joe Justice"]
-        elon["Elon Algorithm"]
-        dan["IndyDevDan"]
-    end
-
-    IDENTITY --> VISION
-    VISION --> ECOSYSTEM
-    PRINCIPLES --> ECOSYSTEM
-    INFLUENCES --> IDENTITY
-
-    connector --> prs
-    connector --> issues
-    connector --> repos
-    connector --> commits
-    connector --> actions
-    binary --> knowledge
-    claudemem -.-> binary
-    agents --> chat
-    skill --> binary
+flowchart LR
+  soul["music"]
+  floor["vector / observability / prep-packet / finance"]
+  joke["kit + bikes-v2"]
+  soul --- floor --- joke
 ```
 
-## The Vision
+## How work moves
 
-**Liberation from corporate tools** - Breaking free from expensive, bloated enterprise software that doesn't serve individual developers or small teams.
+```
+goal → issue → SPEC → agent types → tests → human merges
+```
 
-**Developer autonomy + AI leverage** - Empowering individual developers with AI capabilities to match team-level output.
+A vibe in chat is not an inbox item. No SPEC, no typer. The person who owns the org still rotates secrets, still APPROVE, still merges.
 
-**Connection company, not AI company** - Building connections between tools, services, and workflows. AI is the means, not the product.
+Joke belongs in the product. Secrets, CI, and tests do not get the joke.
 
-## The Ecosystem
+## Principles that are actually true
 
-### Conduit UI
-GitHub API layer and integration framework. Clean, Laravel-style interface to GitHub with modular verb packages:
+**Face matches the catalog.** If the README still sells last year’s app, the brand is lying.
 
-- **Connector**: Core HTTP transport and authentication
-- **Verb Packages**: PRS, Issues, Repos, Commits, Actions - each a focused, composable module
+**CLI first.** A binary you can run. MCP is a layer on `music`, not the product.
 
-### THE SHIT
-Application layer built on the infrastructure:
+**The spec is the gate.** Not a vision deck. A file in the repo with locked decisions, acceptance, and non-goals.
 
-- **Chat App**: Real-time communication interface
-- **Agents**: Autonomous workers executing tasks from specifications
-- **Brain**: Knowledge management and context storage
+**Context is finite.** Do not grow a second brain. Vector is an index. Official facts live in the app that owns them.
 
-### Agentic Toolkit
-Developer tools and infrastructure:
+**Quiet is allowed.** Shipping nothing on a repo for six months is not a moral failure. Advertising it as the flagship is.
 
-- **Laravel Zero CLI**: Single binary CLI, gateway to all agent capabilities
-- **Knowledge Repo**: Personal knowledge management and agent context
-- **claude-mem**: Memory layer for persistent agent context
-- **Claude Skill**: Reusable, shareable agent capabilities
+## This is not
 
-## Operating Principles
+- A Conduit org
+- A Chat app
+- An agent marketplace
+- Liberation-from-corporate-tools copy with a 2025 status report
+- Musk’s algorithm as a personality
 
-### Context is Finite
-Respect token limits. Compress information without losing meaning. Tools must be context-aware and efficient.
-
-### Agents Never Block
-Async by default. Agents work independently within boundaries. Human review after production, not during.
-
-### The Spec IS the Program
-Well-written specifications become executable. The gap between design and implementation shrinks.
-
-### Autonomy with Guardrails
-Agents act freely within defined boundaries. Trust but verify. Design systems with safe failure modes.
-
-### CLI over MCP Overhead
-Command-line interfaces are simple, composable, and universal. Direct tool invocation beats abstraction layers.
-
-## Implementation Status
-
-### Current State (December 2025)
-- Connector package: Core HTTP transport layer
-- Exception handling: GitHub-specific errors implemented
-- Architecture: Moving toward modular verb packages
-
-### Near-Term Goals
-1. Verb package separation into standalone modules
-2. CLI integration with verb packages
-3. Agent integration for autonomous operations
-4. Knowledge layer with persistent context
-
-### Long-Term Vision
-- Ecosystem maturity with seamless integration
-- Community adoption and contribution
-- Agent marketplace for shareable skills
-- Full autonomy for end-to-end workflows
+Those may exist elsewhere. They are not the face of **the-shit**.
 
 ---
 
-For the complete philosophy and detailed explanations, see the [full ecosystem vision documentation](https://github.com/jordanpartridge/personal-knowledge-management/blob/master/docs/ecosystem-vision.md).
+Profile: [`profile/README.md`](profile/README.md)  
+Contract for this rewrite: [`specs/org-face/spec.md`](specs/org-face/spec.md)
